@@ -1,6 +1,6 @@
 # League of Legends Match Outcome Classification (First 10 Minutes)
 
-A supervised machine learning benchmark predicting **Blue Team** match victories in High Diamond ranked *League of Legends* games using only the first 10 minutes of in-game telemetry ([**Kaggle dataset**](https://www.kaggle.com/datasets/bobbyscience/league-of-legends-diamond-ranked-games-10-min/data), **9,879** balanced matches). After pruning redundant and collinear statistics (`38 → 13` features) and running 10-fold cross-validation across **184 hyperparameter configurations**, a tuned **Linear SVM** edged out **K-Nearest Neighbors** on the unseen test set (**72.9%** vs. **72.2%** accuracy; **0.73** vs. **0.72** F1-score).
+A supervised machine learning benchmark predicting **Blue Team** match victories in High Diamond ranked *League of Legends* games using only the first 10 minutes of in-game data ([**Kaggle dataset**](https://www.kaggle.com/datasets/bobbyscience/league-of-legends-diamond-ranked-games-10-min/data), **9,879** balanced matches). After pruning redundant and collinear statistics (`38 → 13` features) and running 10-fold cross-validation across **184 hyperparameter configurations**, a tuned **Linear SVM** edged out **K-Nearest Neighbors** on the unseen test set (**72.9%** vs. **72.2%** accuracy; **0.73** vs. **0.72** F1-score).
 
 ## Approach
 
